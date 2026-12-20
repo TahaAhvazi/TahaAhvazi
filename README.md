@@ -14,7 +14,7 @@
 - 🤖 Exploring **AI integration in Flutter & FastAPI**
 - 💬 Ask me about **Flutter, Django REST, FastAPI, Supabase, Clean Architecture**
 - 📫 How to reach me: [Instagram](https://www.instagram.com/tahaahvazii/) | [LinkedIn](https://www.linkedin.com/in/tahaahvazi/)  
-- ⚡ Fun fact: I code 🧠 and swim 🏊‍♂️ daily!
+
 
 ---
 
